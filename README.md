@@ -1,23 +1,22 @@
-# fpga
+# FPGA Course
 
-Projets FPGA sur la Digilent Basys 3 (Artix-7, `xc7a35tcpg236-1`).
+Mastering FPGA development from scratch on the Digilent Basys 3 (Artix-7 `xc7a35tcpg236-1`)
+Verilog
+Simulation
+Constraints
+Synthesis, place and route, bitstream, without a Vivado GUI project
 
-## Organisation
+## Layout
 
-- `constraints/Basys-3-Master.xdc` : broches de la carte (fichier de Digilent).
-  À copier dans chaque projet, en décommentant les lignes utiles.
-- Un dossier par projet, avec ses sources, son `.xdc` et ses tests.
+`AGENTS.md`: tutor instructions and course plan
+`constraints/Basys-3-Master.xdc`: every pin of the board (Digilent), to copy from
+`src/`, `sim/`: Verilog and testbenches, written along the course
+`build/`: generated, ignored by git
 
-## Outils
+## Dependencies
 
-Vivado 2025.2 (ML Standard), openFPGALoader, Icarus Verilog et GTKWave.
-L'installation est décrite dans mes dotfiles.
-
-```sh
-vivado                               # interface graphique
-iverilog -g2012 -o sim.vvp tb.v top.v && vvp sim.vvp   # simuler
-openFPGALoader -b basys3 design.bit  # charger, effacé à l'extinction
-```
-
-Les fichiers générés par Vivado, dont le projet `.xpr`, ne sont pas suivis par
-git : seuls les sources, les contraintes et les scripts `.tcl` le sont.
+vivado 2025.2 (ML Standard)
+iverilog
+gtkwave
+openFPGALoader
+gcc
