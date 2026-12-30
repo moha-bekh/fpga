@@ -1,0 +1,25 @@
+# Vivado logs and session files
+*.jou
+*.log
+*.str
+.Xil/
+
+# Vivado generated project files (sources, .xdc, .xci and .tcl are kept)
+*.xpr
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+
+# Build output
+build/
+*.bit
+*.bin
+*.dcp
+
+# Simulation
+*.vcd
+*.fst
+*.vvp
